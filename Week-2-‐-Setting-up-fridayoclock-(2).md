@@ -8,9 +8,10 @@ Steps
 1. install nginx 
 2. start nginx service, and enable to start on boot
 3. add config file to nginx
-4. add SERV records for port 80/443 (HTTP/HTTPS)
-5. add SSL cert
-6. Change code slightly: 0.0.0.0 -> 127.0.0.1 (connect via reverse proxy)
+4. delete default config
+5. add SERV records for port 80/443 (HTTP/HTTPS)
+6. add SSL cert
+7. Change code slightly: 0.0.0.0 -> 127.0.0.1 (connect via reverse proxy)
 
 # pm2
 Links
