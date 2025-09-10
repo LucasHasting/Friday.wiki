@@ -9,6 +9,7 @@ Steps
 3. add config file to nginx
 4. add SERV records for port 80/443 (HTTP/HTTPS)
 5. add SSL cert
+6. Change code slightly: 0.0.0.0 -> localhost (connect via reverse proxy)
 
 # pm2
 Links
