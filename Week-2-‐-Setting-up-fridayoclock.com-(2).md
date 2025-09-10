@@ -2,6 +2,7 @@
 Links
 * https://phoenixnap.com/kb/nginx-reverse-proxy
 * https://stackoverflow.com/questions/17413526/nginx-missing-sites-available-directory
+Steps
 1. install nginx 
 2. start nginx service, and enable to start on boot
 3. add config file to nginx
@@ -11,6 +12,7 @@ Links
 # pm2
 Links
 * https://pm2.keymetrics.io/docs/usage/quick-start/
+Steps
 1. npm install pm2 -g
 2. change node app.mjs -> pm2 start app.js
 3. change pkill node -> pm2 stop app.js
