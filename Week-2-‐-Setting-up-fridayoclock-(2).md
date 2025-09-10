@@ -17,6 +17,8 @@ Steps
 Links
 * https://pm2.keymetrics.io/docs/usage/quick-start/
 
+# Week 2 notes link
+
 Steps
 1. npm install pm2 -g
 2. change node app.mjs -> pm2 start app.js
