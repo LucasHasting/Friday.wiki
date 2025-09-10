@@ -2,6 +2,7 @@
 Links
 * https://phoenixnap.com/kb/nginx-reverse-proxy
 * https://stackoverflow.com/questions/17413526/nginx-missing-sites-available-directory
+* https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/
 
 Steps
 1. install nginx 
