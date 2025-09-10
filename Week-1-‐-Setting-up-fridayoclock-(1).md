@@ -19,3 +19,6 @@ Create the VM (Google Cloud): Smallest amount of resources and request static pu
 3. create firewall rule in google cloud for port 3000 - https://cloud.google.com/firewall/docs/using-firewalls
 4. Modified node program slightly (0.0.0.0 instead of 127.0.0.1)
 5. Added A record and 2 SRV Records to go daddy - https://youtu.be/3bhdjNDrWuU?si=OrCAOQvscquprR2Z
+
+# Week 1 notes link
+https://drive.google.com/file/d/1vFrBYTkoQalzK4_jrxRDVxzJL_9dn5ER/view?usp=sharing
