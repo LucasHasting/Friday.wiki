@@ -1,4 +1,4 @@
-Welcome to the Friday wiki!
+Welcome to the Friday wiki! MEETING TUESDAY at 1:50 (barry)
 
 # Setting up fridayoclock
 1. [Week 1](https://github.com/LucasHasting/Friday/wiki/Week-1-%E2%80%90-Setting-up-fridayoclock-(1)) - getting the domain up
