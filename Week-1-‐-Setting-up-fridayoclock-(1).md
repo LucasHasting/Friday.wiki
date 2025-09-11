@@ -41,5 +41,5 @@ Steps
 8. Serving Static dirs in Node Express (skimmed)
 9. Mongoose Step‑by‑Step Guide (skimmed)
 
-# Week 1 notes link
-https://drive.google.com/file/d/1vFrBYTkoQalzK4_jrxRDVxzJL_9dn5ER/view?usp=sharing
+# Other
+* [Week 1 Notes](https://drive.google.com/file/d/1vFrBYTkoQalzK4_jrxRDVxzJL_9dn5ER/view?usp=sharing)
