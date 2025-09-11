@@ -17,6 +17,7 @@ Links
 * [Google Cloud Firewall](https://cloud.google.com/firewall/docs/using-firewalls)
 * [godaddy DNS records](https://youtu.be/3bhdjNDrWuU?si=OrCAOQvscquprR2Z)
 
+Steps
 1. Create the VM (Google Cloud): Smallest amount of resources and request static public IP.
 1. generate ssh key pairs and connect via ssh:
     * ssh-keygen -t ed25519
