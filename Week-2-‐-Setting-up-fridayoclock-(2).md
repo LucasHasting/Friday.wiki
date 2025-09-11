@@ -11,7 +11,7 @@ Steps
 4. delete default config
 5. add SERV records for port 80/443 (HTTP/HTTPS)
 6. add SSL cert
-  * ran into issue of no encryption: resolved by waiting
+    * ran into issue of no encryption: resolved by waiting
 7. Change code slightly: 0.0.0.0 -> 127.0.0.1 (connect via reverse proxy)
 8. Remove port 3000 rule for google cloud firewall
 
