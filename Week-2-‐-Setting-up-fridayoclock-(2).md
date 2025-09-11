@@ -29,6 +29,6 @@ Steps
 
 # Course Webpage Topics
 
-#Other
+# Other
 * godaddy - add subdomain (in domain settings)
 * Week 2 notes
