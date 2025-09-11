@@ -23,7 +23,9 @@ Steps
 2. change node app.mjs -> pm2 start app.js 
 3. change pkill node -> pm2 stop app.js
 
-# Other
+# other
 godaddy - add subdomain (in domain settings)
+
+# Course Webpage Topics
 
 # Week 2 notes link
