@@ -7,7 +7,7 @@ Steps
 1. Added private key to GitHub secrets
     * Ran into small issue: When copying/pasting the private key, ALWAYS include -----BEGIN OPENSSH PRIVATE KEY----- and -----END OPENSSH PRIVATE KEY-----
     * Needed a public key for the runner user
-2. Configure the yml file ()
+2. Configure the yml file (.github/workflows/main.yml)
     * An ssh fix with [github actions](https://github.com/rundeck/rundeck/issues/1655)
 
 # fridayoclock.com - godaddy
