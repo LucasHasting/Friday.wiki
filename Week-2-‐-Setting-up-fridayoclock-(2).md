@@ -25,9 +25,8 @@ Steps
 2. change node app.mjs -> pm2 start app.js 
 3. change pkill node -> pm2 stop app.js
 
-
-
 # Course Webpage Topics
+* [MongoDB Atlas Database Structure](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/MongoDB-Atlas-Database-Structure)
 
 # Other
 * godaddy - add subdomain (in domain settings)
