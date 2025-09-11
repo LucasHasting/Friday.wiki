@@ -1,8 +1,8 @@
 # nginx
 Links
-* https://phoenixnap.com/kb/nginx-reverse-proxy
-* https://stackoverflow.com/questions/17413526/nginx-missing-sites-available-directory
-* https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/
+* [reverse proxy config](https://phoenixnap.com/kb/nginx-reverse-proxy)
+* [nginx stack overflow](https://stackoverflow.com/questions/17413526/nginx-missing-sites-available-directory)
+* [ssl cert](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/)
 
 Steps
 1. install nginx 
@@ -18,7 +18,7 @@ Steps
 
 # pm2
 Links
-* https://pm2.keymetrics.io/docs/usage/quick-start/
+* [pm2 tutorial](https://pm2.keymetrics.io/docs/usage/quick-start/)
 
 Steps
 1. npm install pm2 -g
