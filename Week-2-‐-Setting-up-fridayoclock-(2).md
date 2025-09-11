@@ -12,16 +12,18 @@ Steps
 5. add SERV records for port 80/443 (HTTP/HTTPS)
 6. add SSL cert
 7. Change code slightly: 0.0.0.0 -> 127.0.0.1 (connect via reverse proxy)
+8. Remove port 3000 rule for google cloud firewall
 
 # pm2
 Links
 * https://pm2.keymetrics.io/docs/usage/quick-start/
 
-# Week 2 notes link
-
 Steps
 1. npm install pm2 -g
-2. change node app.mjs -> pm2 start app.js
+2. change node app.mjs -> pm2 start app.js 
 3. change pkill node -> pm2 stop app.js
 
+# Other
 godaddy - add subdomain (in domain settings)
+
+# Week 2 notes link
