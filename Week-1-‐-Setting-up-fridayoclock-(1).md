@@ -20,5 +20,16 @@ Create the VM (Google Cloud): Smallest amount of resources and request static pu
 4. Modified node program slightly (0.0.0.0 instead of 127.0.0.1)
 5. Added A record and 2 SRV Records to go daddy - https://youtu.be/3bhdjNDrWuU?si=OrCAOQvscquprR2Z
 
+# Course Webpage Topics
+1. Agile: Handoffs
+2. Hello Express! Day 01.
+3. Node modules: .js vs. .mjs
+4. Primer: Professional Codes of Ethics for Information Systems
+5. Node Modules & Exports Cheat sheet
+6. Starter Repo Example (skimmed)
+7. Connect Node.js to MongoDB Atlas (Without Mongoose) (skimmed)
+8. Serving Static dirs in Node Express (skimmed)
+9. Mongoose Step‑by‑Step Guide (skimmed)
+
 # Week 1 notes link
 https://drive.google.com/file/d/1vFrBYTkoQalzK4_jrxRDVxzJL_9dn5ER/view?usp=sharing
