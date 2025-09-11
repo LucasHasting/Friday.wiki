@@ -31,15 +31,15 @@ Steps
 5. Added A record and 2 SRV Records to go daddy
 
 # Course Webpage Topics
-1. Agile: Handoffs
-2. Hello Express! Day 01.
-3. Node modules: .js vs. .mjs
-4. Primer: Professional Codes of Ethics for Information Systems
-5. Node Modules & Exports Cheat sheet
-6. Starter Repo Example (skimmed)
-7. Connect Node.js to MongoDB Atlas (Without Mongoose) (skimmed)
-8. Serving Static dirs in Node Express (skimmed)
-9. Mongoose Step‑by‑Step Guide (skimmed)
+1. [Agile: Handoffs](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/Agile:-Handoffs)
+2. [Hello Express! Day 01.](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/Hello-Express!-Day-01.)
+3. [Node modules: .js vs. .mjs](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/Node-modules:-.js-vs.-.mjs)
+4. [Primer: Professional Codes of Ethics for Information Systems](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/%F0%9F%93%84-Primer:-Professional-Codes-of-Ethics-for-Information-Systems)
+5. [Node Modules & Exports Cheat sheet](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/%F0%9F%93%A6-Node-Modules-&-Exports-Cheatsheet)
+6. [Starter Repo Example](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/Starter-Repo-Example) (skimmed)
+7. [Connect Node.js to MongoDB Atlas (Without Mongoose)](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/%F0%9F%97%84%EF%B8%8F-Connect-Node.js-to-MongoDB-Atlas-(Without-Mongoose)) (skimmed)
+8. [Serving Static dirs in Node Express](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/Serving-Static-dirs--in-Node-Express) (skimmed)
+9. [Mongoose Step‑by‑Step Guide](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/%F0%9F%A7%AD-Mongoose-Step%E2%80%91by%E2%80%91Step-Guide) (skimmed)
 
 # Other
 * [Week 1 Notes](https://drive.google.com/file/d/1vFrBYTkoQalzK4_jrxRDVxzJL_9dn5ER/view?usp=sharing)
