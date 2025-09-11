@@ -1,4 +1,4 @@
-# nginx
+# NGINX
 Links
 * [reverse proxy config](https://phoenixnap.com/kb/nginx-reverse-proxy)
 * [nginx stack overflow](https://stackoverflow.com/questions/17413526/nginx-missing-sites-available-directory)
@@ -16,7 +16,7 @@ Steps
 7. Change code slightly: 0.0.0.0 -> 127.0.0.1 (connect via reverse proxy)
 8. Remove port 3000 rule for google cloud firewall
 
-# pm2
+# PM2
 Links
 * [pm2 tutorial](https://pm2.keymetrics.io/docs/usage/quick-start/)
 
@@ -25,9 +25,10 @@ Steps
 2. change node app.mjs -> pm2 start app.js 
 3. change pkill node -> pm2 stop app.js
 
-# other
-godaddy - add subdomain (in domain settings)
+
 
 # Course Webpage Topics
 
-# Week 2 notes link
+#Other
+* godaddy - add subdomain (in domain settings)
+* Week 2 notes
