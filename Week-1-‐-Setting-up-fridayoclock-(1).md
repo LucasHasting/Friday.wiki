@@ -1,24 +1,33 @@
 # CI/CD
-1. What is CI/CD and GitHub Actions - https://www.youtube.com/watch?v=YLtlz88zrLg 
-2. Added private key to GitHub secrets
-* Ran into small issue: When copying/pasting the private key, ALWAYS include -----BEGIN OPENSSH PRIVATE KEY----- and -----END OPENSSH PRIVATE KEY-----
-* Needed a public key for the runner user
-3. The yml file (starter) - https://dev.to/aixart/simplifying-deployment-using-github-actions-and-ssh-for-quick-and-easy-updates-284j
-* An ssh fix with github actions: https://github.com/rundeck/rundeck/issues/1655
+Links
+* [What is CI/CD and GitHub Actions](https://www.youtube.com/watch?v=YLtlz88zrLg)
+* [The yml file (starter)](https://dev.to/aixart/simplifying-deployment-using-github-actions-and-ssh-for-quick-and-easy-updates-284j)
+
+Steps
+1. Added private key to GitHub secrets
+    * Ran into small issue: When copying/pasting the private key, ALWAYS include -----BEGIN OPENSSH PRIVATE KEY----- and -----END OPENSSH PRIVATE KEY-----
+    * Needed a public key for the runner user
+2. Configure the yml file ()
+    * An ssh fix with [github actions](https://github.com/rundeck/rundeck/issues/1655)
 
 # fridayoclock.com - godaddy
-Create the VM (Google Cloud): Smallest amount of resources and request static public IP.
+Links
+* [Google Cloud](https://cloud.google.com/)
+* [SSH Keygen](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+* [Google Cloud Firewall](https://cloud.google.com/firewall/docs/using-firewalls)
+* [godaddy DNS records](https://youtu.be/3bhdjNDrWuU?si=OrCAOQvscquprR2Z)
 
+1. Create the VM (Google Cloud): Smallest amount of resources and request static public IP.
 1. generate ssh key pairs and connect via ssh:
     * ssh-keygen -t ed25519
     * add public key to google cloud vm - (in settings for VM)
-    * ssh rebel@34.72.79.26 - using my private key
+    * ssh user@IP - using my private key
 2. install what is needed:
     * sudo apt update
     * sudo apt install nodejs npm git
-3. create firewall rule in google cloud for port 3000 - https://cloud.google.com/firewall/docs/using-firewalls
+3. create firewall rule in google cloud for port 3000
 4. Modified node program slightly (0.0.0.0 instead of 127.0.0.1)
-5. Added A record and 2 SRV Records to go daddy - https://youtu.be/3bhdjNDrWuU?si=OrCAOQvscquprR2Z
+5. Added A record and 2 SRV Records to go daddy
 
 # Course Webpage Topics
 1. Agile: Handoffs
