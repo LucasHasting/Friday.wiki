@@ -30,4 +30,4 @@ Steps
 
 # Other
 * godaddy - add subdomain (in domain settings)
-* Week 2 notes
+* [Week 2 notes](https://drive.google.com/file/d/1Ek3mxUvgBaKpkxMoDNnaR4EAOKq1V4tC/view?usp=sharing)
