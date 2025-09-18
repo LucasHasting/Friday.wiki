@@ -59,3 +59,25 @@ Final paper
     readiness for class.
 
 ------------------------------------------------------------------------
+
+
+## Past Notes
+
+Define Tasks
+* Intro / BG
+    * As a Sr. Dev => Leadership
+    * How to accelerate Jr. dev (entry level) into productive team 
+        * 10x’er? and 0 or 1x’er? 
+    * BG: generational shift faster, AI 
+* Exploratory 
+    * Engagement: lecture, student, demo
+    * Observation: “products” student help 
+    * Intervention: require teams, … 
+* Confirmatory 
+    * 1:1 with Lucas
+* Discuss + Findings
+    * Notes: team first then individual? 
+    * Code made or they write? 
+    * Scope: tools & pkg (limited, emergent?)
+    * Ideas: extant product, own idea 
+    * motivation: self-paced, grading? 
