@@ -76,6 +76,7 @@ pm2 startup
 pm2 save
 ```
 16. Add private key to GitHub secretes, see how [here](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets).
+* Look at "Creating secrets for a repository"
 17. Setup CI/CD Pipeline to infrastructure. 
 * Use the following file for GitHub actions, modifying anything in <>.
 * It goes in the .github/workflows/main.yml folder, in the project's repository.
