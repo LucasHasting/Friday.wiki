@@ -18,9 +18,48 @@ Steps to setup the fridayoclock infrastructure:
 8. Add the config file from _ to nginx
 9. Go to godaddy (or other service for managing your domain name)
 * We recommend NameCheap
-10. Add an A record to point your domain name to the static IP address on the Google Cloud VM.
-11. Add 2 SRV records, one for HTTP and one for HTTPS
-12. (optional) Add 1 SRV record for SSH
-13. Connect via SSH
-14. Setup the SSL Certificate
-15. Setup CI/CD Pipeline to infrastructure. 
+10. Add DNS Records 
+* Add 1 A record to point your domain name to the static IP address on the Google Cloud VM.
+* Add 2 SRV records, one for HTTP and one for HTTPS
+* (optional) Add 1 SRV record for SSH
+13. Connect via SSH (same as beginning of step 4)
+14. Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/).
+* Be sure to follow the instructions for NGINX.
+15. Add private key to GitHub secretes.
+16. Setup CI/CD Pipeline to infrastructure. 
+* Use the following file for GitHub actions, modifying anything in <>.
+* It goes in the .github/workflows/main.yml folder, in the project's repository.
+
+```
+name:  Start Friday
+# Trigger this workflow on pushes to the specified branch
+on:
+  push:
+    branches:
+      - <branch>
+jobs:
+  deploy:
+    runs-on: ubuntu-latest # Run this job on the latest Ubuntu version
+
+    steps:
+      - name: Start <Project Name>
+        env:
+          PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }} # Reference the private key stored in GitHub Secrets
+        run: |
+          echo "$PRIVATE_KEY" > private_key.pem # Write the private key to a file
+          chmod 600 private_key.pem # Set the appropriate permissions for the key file
+
+          # Establish an SSH connection and execute commands on the remote server
+          ssh -o StrictHostKeyChecking=no -i private_key.pem -tt <user>@<Web Server> <<EOF  
+            # Here Document, allows for multiple commands while connectd to server 
+            cd <Repo_DIR> #go to repo  
+            pm2 stop <app> #in case the website is currently running
+            git pull #update repo
+            pm2 start <app> #start the updated app
+            exit  
+          EOF
+
+          rm -f private_key.pem # Remove the private key file after use for security
+```
+
+Congratulations! You now have infrastructure for your website!
