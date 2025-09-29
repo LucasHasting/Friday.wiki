@@ -13,7 +13,7 @@ Steps to setup the fridayoclock infrastructure:
 4. Connect via ssh and update apt package manager
 5. Install programs
   * nodejs, npm, git, nginx, pm2
-6. Atart nginx service, and enable to start on boot
+6. Start nginx service, and enable to start on boot
 7. Delete default nginx config file
 8. Add the config file from _ to nginx
 9. Add SSL cert
