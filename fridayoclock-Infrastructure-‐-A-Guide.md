@@ -12,8 +12,8 @@ ssh-keygen -t ed25519
 ```
 2. Create the VM (Google Cloud) - give it the smallest amount of resources and request a static public IP, leave default OS.
 3. Edit the instance and put your public key on the Google Cloud VM twice, then save.
-  * Your local username.
-  * The runner username for GitHub actions.
+    * Your local username.
+    * The runner username for GitHub actions.
 4. Connect via ssh and update apt package manager
 ```
 ssh user@<location>
