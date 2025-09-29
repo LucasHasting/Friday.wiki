@@ -35,8 +35,7 @@ ssh-keygen -t ed25519
 
 ```
 ssh user@<location>
-sudo apt update
-```
+sudo apt update```
 
     * An example or this step is shown below:
 
