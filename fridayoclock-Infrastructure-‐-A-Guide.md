@@ -11,10 +11,23 @@ Steps to setup the fridayoclock infrastructure:
   * Your local username.
   * The runner username for GitHub actions.
 4. Connect via ssh and update apt package manager
+```
+sudo apt update
+```
 5. Install programs
   * nodejs, npm, git, nginx, pm2
+```
+sudo apt install nodejs npm git nginx
+sudo npm
+```
 6. Start nginx service, and enable to start on boot
-7. Delete default nginx config file
+```
+
+```
+7. Delete and unlink default nginx config file
+```
+
+```
 8. Add the config file from _ to nginx
 9. Go to godaddy (or other service for managing your domain name)
 * We recommend NameCheap
@@ -31,7 +44,7 @@ Steps to setup the fridayoclock infrastructure:
 * It goes in the .github/workflows/main.yml folder, in the project's repository.
 
 ```
-name:  Start Friday
+name:  <Name>
 # Trigger this workflow on pushes to the specified branch
 on:
   push:
@@ -42,7 +55,7 @@ jobs:
     runs-on: ubuntu-latest # Run this job on the latest Ubuntu version
 
     steps:
-      - name: Start <Project Name>
+      - name: <Name>
         env:
           PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }} # Reference the private key stored in GitHub Secrets
         run: |
