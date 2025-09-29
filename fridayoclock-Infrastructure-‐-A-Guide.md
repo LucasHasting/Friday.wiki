@@ -19,9 +19,9 @@ ssh-keygen -t ed25519
 ssh user@<location>
 sudo apt update
 ```
-* An example or this step is shown below:
+    * An example or this step is shown below:
 5. Install programs
-  * nodejs, npm, git, nginx, pm2
+    * nodejs, npm, git, nginx, pm2
 ```
 sudo apt install nodejs npm git nginx
 sudo npm install pm2 -g
@@ -37,11 +37,11 @@ sudo unlink /etc/nginx/sites-enabled/default
 sudo rm /etc/nginx/sites-enabled/default
 ```
 8. Add the following config file to nginx
-* First, open the following file in a text editor like vim:
+    * First, open the following file in a text editor like vim:
 ```
 sudo vim /etc/nginx/sites-available/reverse-proxy
 ```
-* Then, add the following file, modifying anything in <>
+    * Then, add the following file, modifying anything in <>
 ```
 server {
     listen 443;
@@ -57,30 +57,29 @@ server {
 }
 ```
 9. Go to godaddy (or other service for managing your domain name)
-* We recommend NameCheap
+    * We recommend NameCheap
 10. Add DNS Records 
-* Add 1 A record to point your domain name to the static IP address on the Google Cloud VM.
-* Add 2 SRV records, one for HTTP and one for HTTPS
-* (optional) Add 1 SRV record for SSH
-13. Connect via SSH (same as beginning of step 4)
-14. Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/).
-* Be sure to follow the instructions for NGINX.
-15. Restart nginx
+    * Add 1 A record to point your domain name to the static IP address on the Google Cloud VM.
+    * Add 2 SRV records, one for HTTP and one for HTTPS
+    * (optional) Add 1 SRV record for SSH
+11. Connect via SSH (same as beginning of step 4)
+12. Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/).
+    * Be sure to follow the instructions for NGINX.
+13. Restart nginx
 ```
 sudo systemctl restart nginx
 ```
-16. Start your app and have it start with the system boots up
+14. Start your app and have it start with the system boots up
 ```
 pm2 start <app>
 pm2 startup
 pm2 save
 ```
-16. Add private key to GitHub secretes, see how [here](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets).
-* Look at "Creating secrets for a repository"
-17. Setup CI/CD Pipeline to infrastructure. 
-* Use the following file for GitHub actions, modifying anything in <>.
-* It goes in the .github/workflows/main.yml folder, in the project's repository.
-
+15. Add private key to GitHub secretes, see how [here](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets).
+    * Look at "Creating secrets for a repository"
+16. Setup CI/CD Pipeline to infrastructure. 
+    * Use the following file for GitHub actions, modifying anything in <>.
+    * It goes in the .github/workflows/main.yml folder, in the project's repository.
 ```
 name:  <Name>
 # Trigger this workflow on pushes to the specified branch
