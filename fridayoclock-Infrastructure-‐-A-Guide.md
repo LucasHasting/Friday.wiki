@@ -2,7 +2,7 @@ Pre-requisites:
 1. A Personal Laptop/Computer
 2. Google Cloud Credits (via a professor or your own wallet)
 3. A GitHub account with a repo ready to go
-4. A domain name (we recommend NameCheap)
+4. A domain name (we recommend [NameCheap](https://www.codecademy.com/search?query=Make%20a%20Website%20with%20NameCheap&fromPrevSearch=2d790d2d-2c26-415f-938e-e87fe041e4ab))
 
 Steps to setup the fridayoclock infrastructure:
 1. Generate SSH Keypairs for your local machine and Google Cloud VM.
