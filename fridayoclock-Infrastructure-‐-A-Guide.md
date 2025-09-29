@@ -59,8 +59,12 @@ server {
 13. Connect via SSH (same as beginning of step 4)
 14. Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/).
 * Be sure to follow the instructions for NGINX.
-15. Add private key to GitHub secretes.
-16. Setup CI/CD Pipeline to infrastructure. 
+15. Restart nginx
+```
+sudo systemctl restart nginx
+```
+16. Add private key to GitHub secretes.
+17. Setup CI/CD Pipeline to infrastructure. 
 * Use the following file for GitHub actions, modifying anything in <>.
 * It goes in the .github/workflows/main.yml folder, in the project's repository.
 
