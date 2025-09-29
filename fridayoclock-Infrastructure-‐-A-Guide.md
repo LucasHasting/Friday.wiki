@@ -27,8 +27,8 @@ ssh-keygen -t ed25519
 
 3. Edit the instance and put your public key on the Google Cloud VM twice, then save.
 
-    * Your local username.
-    * The runner username for GitHub actions.
+  * Your local username.
+  * The runner username for GitHub actions.
 
 ![3-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-1.png)
 
@@ -49,7 +49,7 @@ sudo apt update
 
 5. Install programs
 
-    * nodejs, npm, git, nginx, pm2
+  * nodejs, npm, git, nginx, pm2
 
 ```
 sudo apt install nodejs npm git nginx
@@ -72,13 +72,13 @@ sudo rm /etc/nginx/sites-enabled/default
 
 8. Add the following config file to nginx
 
-    * First, open the following file in a text editor like vim:
+  * First, open the following file in a text editor like vim:
 
 ```
 sudo vim /etc/nginx/sites-available/reverse-proxy
 ```
 
-    * Then, add the following file, modifying anything in <>
+  * Then, add the following file, modifying anything in <>
 
 ```
 server {
@@ -97,13 +97,13 @@ server {
 
 9. Go to godaddy (or other service for managing your domain name)
 
-    * We recommend NameCheap
+  * We recommend NameCheap
 
 10. Add DNS Records 
 
-    * Add 1 A record to point your domain name to the static IP address on the Google Cloud VM.
-    * Add 2 SRV records, one for HTTP and one for HTTPS
-    * (optional) Add 1 SRV record for SSH
+  * Add 1 A record to point your domain name to the static IP address on the Google Cloud VM.
+  * Add 2 SRV records, one for HTTP and one for HTTPS
+  * (optional) Add 1 SRV record for SSH
 
 ![10-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/10-2.png)
 
@@ -113,7 +113,7 @@ server {
 
 12. Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/).
 
-    * Be sure to follow the instructions for NGINX.
+  * Be sure to follow the instructions for NGINX.
 
 13. Restart nginx
 
@@ -131,12 +131,12 @@ pm2 save
 
 15. Add private key to GitHub secretes, see how [here](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets).
 
-    * Look at "Creating secrets for a repository"
+  * Look at "Creating secrets for a repository"
 
 16. Setup CI/CD Pipeline to infrastructure. 
 
-    * Use the following file for GitHub actions, modifying anything in <>.
-    * It goes in the .github/workflows/main.yml folder, in the project's repository.
+  * Use the following file for GitHub actions, modifying anything in <>.
+  * It goes in the .github/workflows/main.yml folder, in the project's repository.
 
 ```
 name:  <Name>
