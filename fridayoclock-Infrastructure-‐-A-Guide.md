@@ -11,7 +11,6 @@ Steps to setup the fridayoclock infrastructure:
 
 ```
 ssh-keygen -t ed25519
-
 ```
 
 2. Create the VM (Google Cloud) - give it the smallest amount of resources and request a static public IP, leave default OS.
