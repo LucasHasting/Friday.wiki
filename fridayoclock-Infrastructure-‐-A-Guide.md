@@ -18,17 +18,38 @@ sudo apt update
   * nodejs, npm, git, nginx, pm2
 ```
 sudo apt install nodejs npm git nginx
-sudo npm
+sudo npm install pm2 -g
 ```
 6. Start nginx service, and enable to start on boot
 ```
-
+sudo systemctl start nginx
+sudo systemctl enable nginx
 ```
 7. Delete and unlink default nginx config file
 ```
-
+sudo unlink /etc/nginx/sites-enabled/default
+sudo rm /etc/nginx/sites-enabled/default
 ```
-8. Add the config file from _ to nginx
+8. Add the following config file to nginx
+* First, open the following file in a text editor like vim:
+```
+sudo vim /etc/nginx/sites-available/reverse-proxy
+```
+* Then, add the following, modifying anything in <>
+```
+server {
+    listen 443;
+    server_name <domain name>;
+
+    location / {
+        proxy_pass http://127.0.0.1:<port used>;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+```
 9. Go to godaddy (or other service for managing your domain name)
 * We recommend NameCheap
 10. Add DNS Records 
