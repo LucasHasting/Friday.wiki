@@ -16,8 +16,10 @@ ssh-keygen -t ed25519
   * The runner username for GitHub actions.
 4. Connect via ssh and update apt package manager
 ```
+ssh user@<location>
 sudo apt update
 ```
+* An example or this step is shown below:
 5. Install programs
   * nodejs, npm, git, nginx, pm2
 ```
