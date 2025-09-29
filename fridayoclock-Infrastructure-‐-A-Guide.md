@@ -60,13 +60,14 @@ server {
 14. Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/).
 * Be sure to follow the instructions for NGINX.
 15. Restart nginx
+```
+sudo systemctl restart nginx
+```
 16. Start your app and have it start with the system boots up
 ```
 pm2 start <app>
 pm2 startup
 pm2 save
-```
-sudo systemctl restart nginx
 ```
 16. Add private key to GitHub secretes.
 17. Setup CI/CD Pipeline to infrastructure. 
