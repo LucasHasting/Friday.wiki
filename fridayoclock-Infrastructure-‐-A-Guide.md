@@ -121,7 +121,7 @@ server {
 sudo systemctl restart nginx
 ```
 
-14. Start your app and have it start with the system boots up
+14. Start your app and have it start when the system boots up
 
 ```
 pm2 start <app>
