@@ -11,15 +11,24 @@ Steps to setup the fridayoclock infrastructure:
 ssh-keygen -t ed25519
 ```
 2. Create the VM (Google Cloud) - give it the smallest amount of resources and request a static public IP, leave default OS.
+![2-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-1.png)
+![2-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-2.png)
+![2-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-3.png)
+![2-4](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-4.png)
+![2-5](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-5.png)
 3. Edit the instance and put your public key on the Google Cloud VM twice, then save.
     * Your local username.
     * The runner username for GitHub actions.
+![3-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-1.png)
+![3-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-2.png)
+![3-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-3.png)
 4. Connect via ssh and update apt package manager
 ```
 ssh user@<location>
 sudo apt update
 ```
     * An example or this step is shown below:
+![4](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/4.png)
 5. Install programs
     * nodejs, npm, git, nginx, pm2
 ```
@@ -62,6 +71,8 @@ server {
     * Add 1 A record to point your domain name to the static IP address on the Google Cloud VM.
     * Add 2 SRV records, one for HTTP and one for HTTPS
     * (optional) Add 1 SRV record for SSH
+![10-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/10-2.png)
+![10-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/10-1.png)
 11. Connect via SSH (same as beginning of step 4)
 12. Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/).
     * Be sure to follow the instructions for NGINX.
