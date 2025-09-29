@@ -16,12 +16,11 @@ Steps to setup the fridayoclock infrastructure:
 6. Start nginx service, and enable to start on boot
 7. Delete default nginx config file
 8. Add the config file from _ to nginx
-9. Add SSL cert
-10. Go to godaddy (or other service for managing your domain name)
+9. Go to godaddy (or other service for managing your domain name)
 * We recommend NameCheap
-11. Add an A record to point your domain name to the static IP address on the Google Cloud VM.
-12. Add 2 SRV records, one for HTTP and one for HTTPS
-13. (optional) Add 1 SRV record for SSH
-14. Connect via SSH
-15. Setup the SSL Certificate
-16. Setup CI/CD Pipeline to infrastructure. 
+10. Add an A record to point your domain name to the static IP address on the Google Cloud VM.
+11. Add 2 SRV records, one for HTTP and one for HTTPS
+12. (optional) Add 1 SRV record for SSH
+13. Connect via SSH
+14. Setup the SSL Certificate
+15. Setup CI/CD Pipeline to infrastructure. 
