@@ -42,9 +42,8 @@ ssh-keygen -t ed25519
 ssh user@<location>
 sudo apt update
 ```
-
-    
-    * An example or this step is shown below:
+  
+  * An example or this step is shown below:
 
 ![4](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/4.png)
 
