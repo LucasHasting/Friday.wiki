@@ -1,12 +1,12 @@
 Pre-requisites:
 1. A Personal Laptop/Computer.
 2. Google Cloud Credits (via a professor or your own wallet).
-3. A GitHub account with a repo ready to go.
+3. A GitHub account with a repo ready to go (a js app).
 4. A domain name (we recommend [NameCheap](https://www.codecademy.com/search?query=Make%20a%20Website%20with%20NameCheap&fromPrevSearch=2d790d2d-2c26-415f-938e-e87fe041e4ab)).
 
 Steps to setup the fridayoclock infrastructure:
 1. Generate SSH Keypairs on your local machine for your local machine and Google Cloud VM.
-2. Create the VM (Google Cloud) - give it the smallest amount of resources and request a static public IP.
+2. Create the VM (Google Cloud) - give it the smallest amount of resources and request a static public IP, leave default OS.
 3. Edit the instance and put your public key on the Google Cloud VM twice, then save.
   * Your local username.
   * The runner username for GitHub actions.
@@ -60,6 +60,11 @@ server {
 14. Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/).
 * Be sure to follow the instructions for NGINX.
 15. Restart nginx
+16. Start your app and have it start with the system boots up
+```
+pm2 start <app>
+pm2 startup
+pm2 save
 ```
 sudo systemctl restart nginx
 ```
