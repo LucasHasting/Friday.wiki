@@ -35,7 +35,7 @@ sudo rm /etc/nginx/sites-enabled/default
 ```
 sudo vim /etc/nginx/sites-available/reverse-proxy
 ```
-* Then, add the following, modifying anything in <>
+* Then, add the following file, modifying anything in <>
 ```
 server {
     listen 443;
