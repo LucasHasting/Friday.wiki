@@ -24,6 +24,7 @@ ssh-keygen -t ed25519
 ![3-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-2.png)
 
 ![3-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-3.png)
+
 4. Connect via ssh and update apt package manager
 ```
 ssh user@<location>
