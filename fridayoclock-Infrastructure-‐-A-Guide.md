@@ -19,13 +19,27 @@ Steps to setup the fridayoclock infrastructure:
 
 _Generate SSH Keypairs on your local machine for your local machine and Google Cloud VM._
 
+- head to your local dev box
+- pull up your terminal 
+
 ```bash
 ssh-keygen -t ed25519
 ```
 
-## 2. Create the VM (Google Cloud) - give it the smallest amount of resources and request a static public IP, leave default OS.
+## 2. Create the VM (Google Cloud)
+
+- now head over to g/cloud
+- sign in 
+
+
+_give it the smallest amount of resources and request a static public IP, leave default OS._
+
+### Do this pic...
 
 ![2-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-1.png)
+
+
+### this pic...
 
 ![2-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-2.png)
 
