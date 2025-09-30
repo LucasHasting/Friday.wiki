@@ -15,7 +15,9 @@ Prerequisites:
 
 Steps to setup the fridayoclock infrastructure:
 
-## 1️⃣ Generate SSH Keypairs on your local machine for your local machine and Google Cloud VM.
+## 1️⃣ SSH 🔐🔑
+
+_Generate SSH Keypairs on your local machine for your local machine and Google Cloud VM._
 
 ```bash
 ssh-keygen -t ed25519
