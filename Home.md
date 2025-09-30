@@ -9,4 +9,3 @@ An [Overview of the Infrastructure](https://lucashasting.github.io/Friday/)
 
 # Making fridayoclock - The Website
 1. Week 1 - (WIP)
-1. Week 2 - (WIP)
