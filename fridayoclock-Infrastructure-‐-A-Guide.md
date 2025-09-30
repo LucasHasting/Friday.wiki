@@ -1,19 +1,27 @@
-Pre-requisites:
+## What are we doing...
+
+a step by step of nothing (other than prereqs) => code to gh with ci/cd to g/cloud server to domain 
+
+Prerequisites:
 1. A Personal Laptop/Computer.
 2. Google Cloud Credits (via a professor or your own wallet).
 3. A GitHub account with a repo ready to go (a js app).
 4. A registered domain name (we recommend [NameCheap](https://www.codecademy.com/search?query=Make%20a%20Website%20with%20NameCheap&fromPrevSearch=2d790d2d-2c26-415f-938e-e87fe041e4ab)).
 5. SSH Installed (might be installed by default)
 
+
+---
+
+
 Steps to setup the fridayoclock infrastructure:
 
-1. Generate SSH Keypairs on your local machine for your local machine and Google Cloud VM.
+## 1️⃣ Generate SSH Keypairs on your local machine for your local machine and Google Cloud VM.
 
-```
+```bash
 ssh-keygen -t ed25519
 ```
 
-2. Create the VM (Google Cloud) - give it the smallest amount of resources and request a static public IP, leave default OS.
+## 2. Create the VM (Google Cloud) - give it the smallest amount of resources and request a static public IP, leave default OS.
 
 ![2-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-1.png)
 
