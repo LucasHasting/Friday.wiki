@@ -2,7 +2,7 @@
 
 A step by step of nothing (other than pre-reqs) => code to GitHub with CI/CD to Google Cloud server to domain.
 
-Goal: Setup a production pipeline
+_Goal: Setup a production pipeline._
 
 Prerequisites:
 1. A Personal Laptop/Computer.
