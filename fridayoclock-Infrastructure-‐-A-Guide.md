@@ -50,24 +50,24 @@ _Give it some resources and request a static public IP, leave default OS._
 
 _We choose the smallest size, if you will use a database, you will need more memory._
 
-![2-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-4.png)
+![2-3](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/2-4.png)
 
-![2-4](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-3.png)
+![2-4](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/2-3.png)
 
 ### Go to Networking (on the left hand side) -> External IPv4 Address -> Ephemeral -> Reserve static external IP address.
 
-![2-5](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-5.png)
+![2-5](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/2-5.png)
 
 ## 3️⃣. Add SSH Public 🔑
 
 ### You will be brought back to the instances. Click on the instance.
-![3-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-1.png)
+![3-1](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/3-1.png)
 
 ### Edit the instance.
-![3-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-2.png)
+![3-2](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/3-2.png)
 
 ### Scroll until you find SSH keys, add your keys. Be sure to include your user and the runner user.
-![3-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-3.png)
+![3-3](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/3-3.png)
 
 ## 4️⃣. Programs and 📦
 
@@ -81,7 +81,7 @@ ssh user@<location>
 sudo apt update
 ```
 
-![4](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/4.png)
+![4](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/4.png)
 
 ### Install what is needed.
 * Our example project needs: nodejs, npm, git, nginx, pm2.
@@ -142,9 +142,9 @@ server {
   * Add 2 SRV records, one for HTTP and one for HTTPS.
   * (Optional) Add 1 SRV record for SSH.
 
-![10-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/10-2.png)
+![10-2](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/10-2.png)
 
-![10-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/10-1.png)
+![10-1](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/10-1.png)
 
 
 ## 7️⃣. SSL
@@ -199,7 +199,7 @@ _Setup the file yml file._
 name:  <Name>
 # Trigger this workflow on pushes to the specified branch
 on:
-  push:
+  <push|pull_request>:
     branches:
       - <branch>
 jobs:
@@ -216,7 +216,7 @@ jobs:
 
           # Establish an SSH connection and execute commands on the remote server
           ssh -o StrictHostKeyChecking=no -i private_key.pem -tt <user>@<Web Server> <<EOF  
-            # Here Document, allows for multiple commands while connectd to server 
+            # Here Document, allows for multiple commands while connected to server 
             cd <Repo_DIR> #go to repo  
             pm2 stop <app> #in case the website is currently running
             git pull #update repo
