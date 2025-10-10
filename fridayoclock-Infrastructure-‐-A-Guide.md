@@ -9,7 +9,6 @@ Prerequisites:
 4. A registered domain name (we recommend [NameCheap](https://www.codecademy.com/search?query=Make%20a%20Website%20with%20NameCheap&fromPrevSearch=2d790d2d-2c26-415f-938e-e87fe041e4ab)).
 5. SSH Installed (might be installed by default)
 
-
 ---
 
 
@@ -26,38 +25,41 @@ _Generate SSH Keypairs on your local machine for your local machine and Google C
 ssh-keygen -t ed25519
 ```
 
-## 2. Create the VM (Google Cloud)
+## 2. Google ☁ VM
 
 - now head over to g/cloud
 - sign in 
+- click the 3 horizontal bars in the upper left corner
 
+_give it some resources and request a static public IP, leave default OS._
 
-_give it the smallest amount of resources and request a static public IP, leave default OS._
-
-### Do this pic...
+### Go to Compute Engine -> VM instances
 
 ![2-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-1.png)
 
+### Select your resources
 
-### this pic...
+![2-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-3.png)
 
-![2-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-2.png)
+### We choose the smallest size, if you have a database, you will need more memory
 
-![2-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-3.png)
+![2-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-2.png)
 
 ![2-4](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-4.png)
 
+### Go to Networking (on the left hand side) -> External IPv4 Address -> Ephemeral -> Reserve static external IP address
+
 ![2-5](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-5.png)
 
-3. Edit the instance and put your public key on the Google Cloud VM twice, then save.
+3. Add SSH Public 🔑
 
-  * Your local username.
-  * The runner username for GitHub actions.
-
+### You will be brought back to the instances. Click on the instance
 ![3-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-1.png)
 
+### Edit the instance
 ![3-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-2.png)
 
+### Scroll until you find SSH keys, add your keys. Be sure to include your user and the runner user
 ![3-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-3.png)
 
 4. Connect via ssh and update apt package manager
@@ -194,4 +196,4 @@ jobs:
           rm -f private_key.pem # Remove the private key file after use for security
 ```
 
-Congratulations! You now have infrastructure for your website!
+Congratulations! You now have a CI/CD Pipeline to a web server hosted in Google Cloud!
