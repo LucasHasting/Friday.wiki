@@ -10,6 +10,5 @@ Welcome to the Friday wiki! MEETING TUESDAY at ~ 1:50 (barry), [Course Webpage](
 # Making fridayoclock - The Website
 1. Week 1 - 🦴 Authentication
 2. Week 2 - 🦴 Dashboard and Friday Features
-2. Week 3 - More Friday Features
-3. Week 4 - Email and Cleanup
-3. Week 5 - Revise
+...
+n. Wrapping Up
