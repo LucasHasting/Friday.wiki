@@ -54,7 +54,7 @@ _give it some resources and request a static public IP, leave default OS._
 
 ![2-5](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-5.png)
 
-3. Add SSH Public 🔑
+## 3. Add SSH Public 🔑
 
 ### You will be brought back to the instances. Click on the instance
 ![3-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-1.png)
