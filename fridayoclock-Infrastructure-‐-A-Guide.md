@@ -2,7 +2,7 @@
 
 A step by step of nothing (other than pre-reqs) => code to GitHub with CI/CD to Google Cloud server to domain.
 
-_User Story: As a web developer, I want a CI/CD Pipeline, so that I can make a cool website._
+_User Story: As a web developer, I want a web server and a CI/CD pipeline, so that I can make a cool website._
 
 _Goal: Setup a production pipeline._
 
