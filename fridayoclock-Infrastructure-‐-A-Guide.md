@@ -2,6 +2,8 @@
 
 A step by step of nothing (other than pre-reqs) => code to GitHub with CI/CD to Google Cloud server to domain.
 
+Goal: Setup a production pipeline
+
 Prerequisites:
 1. A Personal Laptop/Computer.
 2. Google Cloud Credits (via a professor or your own wallet).
