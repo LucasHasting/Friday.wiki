@@ -62,7 +62,7 @@ _give it some resources and request a static public IP, leave default OS._
 ### Scroll until you find SSH keys, add your keys. Be sure to include your user and the runner user
 ![3-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-3.png)
 
-4. Connect via ssh and update apt package manager
+## 4. Connect via ssh and update apt package manager
 
 ```
 ssh user@<location>
@@ -73,7 +73,7 @@ sudo apt update
 
 ![4](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/4.png)
 
-5. Install programs
+## 5. Install programs
 
   * nodejs, npm, git, nginx, pm2
 
@@ -82,21 +82,21 @@ sudo apt install nodejs npm git nginx
 sudo npm install pm2 -g
 ```
 
-6. Start nginx service, and enable to start on boot
+## 6. Start nginx service, and enable to start on boot
 
 ```
 sudo systemctl start nginx
 sudo systemctl enable nginx
 ```
 
-7. Delete and unlink default nginx config file
+## 7. Delete and unlink default nginx config file
 
 ```
 sudo unlink /etc/nginx/sites-enabled/default
 sudo rm /etc/nginx/sites-enabled/default
 ```
 
-8. Add the following config file to nginx
+## 8. Add the following config file to nginx
 
   * First, open the following file in a text editor like vim:
 
@@ -121,11 +121,11 @@ server {
 }
 ```
 
-9. Go to godaddy (or other service for managing your domain name)
+## 9. Go to godaddy (or other service for managing your domain name)
 
   * We recommend NameCheap
 
-10. Add DNS Records 
+## 10. Add DNS Records 
 
   * Add 1 A record to point your domain name to the static IP address on the Google Cloud VM.
   * Add 2 SRV records, one for HTTP and one for HTTPS
@@ -135,19 +135,19 @@ server {
 
 ![10-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/10-1.png)
 
-11. Connect via SSH (same as beginning of step 4)
+## 11. Connect via SSH (same as beginning of step 4)
 
-12. Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/).
+## 12. Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/).
 
   * Be sure to follow the instructions for NGINX.
 
-13. Restart nginx
+## 13. Restart nginx
 
 ```
 sudo systemctl restart nginx
 ```
 
-14. Start your app and have it start when the system boots up
+## 14. Start your app and have it start when the system boots up
 
 ```
 pm2 start <app>
@@ -155,11 +155,11 @@ pm2 startup
 pm2 save
 ```
 
-15. Add private key to GitHub secretes, see how [here](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets).
+## 15. Add private key to GitHub secretes, see how [here](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets).
 
   * Look at "Creating secrets for a repository"
 
-16. Setup CI/CD Pipeline to infrastructure. 
+## 16. Setup CI/CD Pipeline to infrastructure. 
 
   * Use the following file for GitHub actions, modifying anything in <>.
   * It goes in the .github/workflows/main.yml folder, in the project's repository.
