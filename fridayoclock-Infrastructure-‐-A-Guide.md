@@ -42,13 +42,13 @@ _give it some resources and request a static public IP, leave default OS._
 
 ### Select your resources
 
-![2-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-3.png)
+![2-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-2.png)
 
 _We choose the smallest size, if you will use a database, you will need more memory_
 
-![2-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-2.png)
+![2-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-4.png)
 
-![2-4](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-4.png)
+![2-4](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-3.png)
 
 ### Go to Networking (on the left hand side) -> External IPv4 Address -> Ephemeral -> Reserve static external IP address
 
