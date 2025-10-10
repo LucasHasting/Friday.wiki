@@ -142,7 +142,7 @@ server {
 ![10-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/10-1.png)
 
 
-## 7. 
+## 7. SSL
 
 _ Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/). _
 * Be sure to follow the instructions for NGINX.
