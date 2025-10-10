@@ -42,11 +42,11 @@ _Give it some resources and request a static public IP, leave default OS._
 
 ### Go to Compute Engine -> VM instances.
 
-![2-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-1.png)
+![2-1](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/2-1.png)
 
 ### Select your resources.
 
-![2-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-2.png)
+![2-2](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/2-2.png)
 
 _We choose the smallest size, if you will use a database, you will need more memory._
 
