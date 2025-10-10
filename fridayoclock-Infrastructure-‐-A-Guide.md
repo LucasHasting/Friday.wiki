@@ -176,7 +176,7 @@ pm2 save
 
 ## (Optional). Setup MongoDB Locally
 
-_Instructions are [here]()._
+_Instructions are [here](https://www.mongodb.com/docs/v7.0/tutorial/install-mongodb-on-ubuntu/)._
 
 ## 8. CI/CD
 
