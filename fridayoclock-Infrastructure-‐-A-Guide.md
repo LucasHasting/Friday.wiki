@@ -44,7 +44,7 @@ _give it some resources and request a static public IP, leave default OS._
 
 ![2-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-3.png)
 
-### We choose the smallest size, if you will use a database, you will need more memory
+_ We choose the smallest size, if you will use a database, you will need more memory _
 
 ![2-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-2.png)
 
@@ -67,7 +67,7 @@ _give it some resources and request a static public IP, leave default OS._
 
 ## 4. Programs and 📦
 
-_ Connect via ssh and update apt package manager _
+### Connect via ssh and update apt package manager
 
 - head to your local dev box
 - pull up your terminal 
@@ -79,7 +79,8 @@ sudo apt update
 
 ![4](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/4.png)
 
-_ Install what is needed, our example project needs: nodejs, npm, git, nginx, pm2 _
+### Install what is needed
+_ our example project needs: nodejs, npm, git, nginx, pm2 _
 
 ```
 sudo apt install nodejs npm git nginx
@@ -88,29 +89,29 @@ sudo npm install pm2 -g
 
 ## 5. NGINX
 
-_ Start NGINX service, and enable to start on boot _
+### Start NGINX service, and enable to start on boot 
 
 ```
 sudo systemctl start nginx
 sudo systemctl enable nginx
 ``` 
 
-_ Delete and unlink default NGINX config file _
+### Delete and unlink default NGINX config file 
 
 ```
 sudo unlink /etc/nginx/sites-enabled/default
 sudo rm /etc/nginx/sites-enabled/default
 ```
 
-_ Add the config file to NGINX _
+### Add the config file to NGINX 
 
-### Open the following file in a text editor like vim:
+_ Open the following file in a text editor like vim _
 
 ```
 sudo vim /etc/nginx/sites-available/reverse-proxy
 ```
 
-### Add the following file, modifying anything in <>
+_ Add the following file, modifying anything in <> _
 
 ```
 server {
@@ -144,10 +145,12 @@ server {
 
 ## 7. SSL
 
-_ Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/). _
+### Setup the SSL Certificate ### 
+
+_ follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/). _
 * Be sure to follow the instructions for NGINX.
 
-_ Connect via ssh _
+### Connect via ssh 
 
 - head to your local dev box
 - pull up your terminal 
@@ -171,15 +174,20 @@ pm2 startup
 pm2 save
 ```
 
-## (Optional). Setup MongoDB Locally, instructions are [here]().
+## (Optional). Setup MongoDB Locally
+
+_ Instructions are [here]() _
 
 ## 8. CI/CD
 
-_ Add private key to GitHub secretes, see how [here](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets). _
-  * Look at "Creating secrets for a repository"
+### Add private key to GitHub secretes 
 
-_ Setup CI/CD Pipeline to infrastructure. _ 
+_ Instructions are [here](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets). _
+* Look at "Creating secrets for a repository"
 
+### Setup CI/CD Pipeline to infrastructure.  
+
+_ Setup the file yml file _
 * Use the following file for GitHub actions, modifying anything in <>.
 * It goes in the .github/workflows/main.yml folder, in the project's repository.
 
