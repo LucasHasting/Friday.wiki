@@ -222,5 +222,6 @@ jobs:
 
           rm -f private_key.pem # Remove the private key file after use for security
 ```
+---
 
 Congratulations! You now have a CI/CD Pipeline to a web server hosted in Google Cloud!
