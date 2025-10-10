@@ -7,4 +7,7 @@ Welcome to the Friday wiki! MEETING TUESDAY at ~ 1:50 (barry), [Course Webpage](
 4. [Wrapping Up](https://github.com/LucasHasting/Friday/wiki/fridayoclock-Infrastructure-%E2%80%90-A-Guide) - Infrastructure (A Guide)
 
 # Making fridayoclock - The Website
-1. Week 1 - (WIP)
+1. Week 1 - 🦴 Authentication
+2. Week 2 - 🦴 Dashboard and Friday Features
+3. Week 3 - Email and Cleanup
+3. Week 4 - Revise
