@@ -25,6 +25,9 @@ _Generate SSH Keypairs on your local machine for your local machine and Google C
 ssh-keygen -t ed25519
 ```
 
+- save the ssh key in a location you will remember
+- .pub = public key, otherwise it is the private key
+
 ## 2. Google ☁ VM
 
 - now head over to g/cloud
@@ -41,7 +44,7 @@ _give it some resources and request a static public IP, leave default OS._
 
 ![2-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-3.png)
 
-### We choose the smallest size, if you have a database, you will need more memory
+### We choose the smallest size, if you will use a database, you will need more memory
 
 ![2-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-2.png)
 
@@ -62,49 +65,52 @@ _give it some resources and request a static public IP, leave default OS._
 ### Scroll until you find SSH keys, add your keys. Be sure to include your user and the runner user
 ![3-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-3.png)
 
-## 4. Connect via ssh and update apt package manager
+## 4. Programs and 📦
+
+_ Connect via ssh and update apt package manager _
+
+- head to your local dev box
+- pull up your terminal 
 
 ```
 ssh user@<location>
 sudo apt update
 ```
-  
-  * An example or this step is shown below:
 
 ![4](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/4.png)
 
-## 5. Install programs
-
-  * nodejs, npm, git, nginx, pm2
+_ Install what is needed, our example project needs: nodejs, npm, git, nginx, pm2 _
 
 ```
 sudo apt install nodejs npm git nginx
 sudo npm install pm2 -g
 ```
 
-## 6. Start nginx service, and enable to start on boot
+## 5. NGINX
+
+_ Start NGINX service, and enable to start on boot _
 
 ```
 sudo systemctl start nginx
 sudo systemctl enable nginx
-```
+``` 
 
-## 7. Delete and unlink default nginx config file
+_ Delete and unlink default NGINX config file _
 
 ```
 sudo unlink /etc/nginx/sites-enabled/default
 sudo rm /etc/nginx/sites-enabled/default
 ```
 
-## 8. Add the following config file to nginx
+_ Add the config file to NGINX _
 
-  * First, open the following file in a text editor like vim:
+### Open the following file in a text editor like vim:
 
 ```
 sudo vim /etc/nginx/sites-available/reverse-proxy
 ```
 
-  * Then, add the following file, modifying anything in <>
+### Add the following file, modifying anything in <>
 
 ```
 server {
@@ -121,12 +127,12 @@ server {
 }
 ```
 
-## 9. Go to godaddy (or other service for managing your domain name)
+## 6. Go👨‍👦/Domain Setup
 
-  * We recommend NameCheap
+### Go to godaddy (or other service for managing your domain name)
+* We recommend NameCheap
 
-## 10. Add DNS Records 
-
+### Add DNS Records 
   * Add 1 A record to point your domain name to the static IP address on the Google Cloud VM.
   * Add 2 SRV records, one for HTTP and one for HTTPS
   * (optional) Add 1 SRV record for SSH
@@ -135,19 +141,29 @@ server {
 
 ![10-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/10-1.png)
 
-## 11. Connect via SSH (same as beginning of step 4)
 
-## 12. Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/).
+## 7. 
 
-  * Be sure to follow the instructions for NGINX.
+_ Setup the SSL Certificate, follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/). _
+* Be sure to follow the instructions for NGINX.
 
-## 13. Restart nginx
+_ Connect via ssh _
+
+- head to your local dev box
+- pull up your terminal 
+
+```
+ssh user@<location>
+sudo apt update
+```
+
+### Restart nginx
 
 ```
 sudo systemctl restart nginx
 ```
 
-## 14. Start your app and have it start when the system boots up
+### Start your app and have it start when the system boots up
 
 ```
 pm2 start <app>
@@ -155,14 +171,17 @@ pm2 startup
 pm2 save
 ```
 
-## 15. Add private key to GitHub secretes, see how [here](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets).
+## (Optional). Setup MongoDB Locally, instructions are [here]().
 
+## 8. CI/CD
+
+_ Add private key to GitHub secretes, see how [here](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets). _
   * Look at "Creating secrets for a repository"
 
-## 16. Setup CI/CD Pipeline to infrastructure. 
+_ Setup CI/CD Pipeline to infrastructure. _ 
 
-  * Use the following file for GitHub actions, modifying anything in <>.
-  * It goes in the .github/workflows/main.yml folder, in the project's repository.
+* Use the following file for GitHub actions, modifying anything in <>.
+* It goes in the .github/workflows/main.yml folder, in the project's repository.
 
 ```
 name:  <Name>
