@@ -44,7 +44,7 @@ _give it some resources and request a static public IP, leave default OS._
 
 ![2-2](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-3.png)
 
-_ We choose the smallest size, if you will use a database, you will need more memory _
+_We choose the smallest size, if you will use a database, you will need more memory_
 
 ![2-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-2.png)
 
@@ -80,7 +80,7 @@ sudo apt update
 ![4](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/4.png)
 
 ### Install what is needed
-_ our example project needs: nodejs, npm, git, nginx, pm2 _
+* our example project needs: nodejs, npm, git, nginx, pm2 
 
 ```
 sudo apt install nodejs npm git nginx
@@ -105,13 +105,13 @@ sudo rm /etc/nginx/sites-enabled/default
 
 ### Add the config file to NGINX 
 
-_ Open the following file in a text editor like vim _
+_Open the following file in a text editor like vim_
 
 ```
 sudo vim /etc/nginx/sites-available/reverse-proxy
 ```
 
-_ Add the following file, modifying anything in <> _
+_Add the following file, modifying anything in <>_
 
 ```
 server {
@@ -147,7 +147,7 @@ server {
 
 ### Setup the SSL Certificate ### 
 
-_ follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/). _
+_follow the guide [here](https://www.inmotionhosting.com/support/website/ssl/lets-encrypt-ssl-ubuntu-with-certbot/)._
 * Be sure to follow the instructions for NGINX.
 
 ### Connect via ssh 
@@ -176,18 +176,18 @@ pm2 save
 
 ## (Optional). Setup MongoDB Locally
 
-_ Instructions are [here]() _
+_Instructions are [here]()_
 
 ## 8. CI/CD
 
 ### Add private key to GitHub secretes 
 
-_ Instructions are [here](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets). _
+_Instructions are [here](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets)._
 * Look at "Creating secrets for a repository"
 
 ### Setup CI/CD Pipeline to infrastructure.  
 
-_ Setup the file yml file _
+_Setup the file yml file_
 * Use the following file for GitHub actions, modifying anything in <>.
 * It goes in the .github/workflows/main.yml folder, in the project's repository.
 
