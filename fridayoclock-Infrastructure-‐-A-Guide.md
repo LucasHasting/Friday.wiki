@@ -16,7 +16,7 @@ Steps to setup the fridayoclock infrastructure:
 
 ## 1️⃣ SSH 🔐🔑
 
-_Generate SSH Keypairs on your local machine for your local machine and Google Cloud VM._
+### Generate SSH Keypairs on your local machine
 
 - head to your local dev box
 - pull up your terminal 
