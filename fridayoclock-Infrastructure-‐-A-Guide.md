@@ -30,7 +30,7 @@ ssh-keygen -t ed25519
 - Save the ssh key in a location you will remember.
 - .pub = public key, otherwise it is the private key.
 
-## 2. Google ☁ VM
+## 2️⃣. Google ☁ VM
 
 - Now head over to Google Cloud.
 - Sign in.
@@ -56,7 +56,7 @@ _We choose the smallest size, if you will use a database, you will need more mem
 
 ![2-5](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/2-5.png)
 
-## 3. Add SSH Public 🔑
+## 3️⃣. Add SSH Public 🔑
 
 ### You will be brought back to the instances. Click on the instance.
 ![3-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-1.png)
@@ -67,7 +67,7 @@ _We choose the smallest size, if you will use a database, you will need more mem
 ### Scroll until you find SSH keys, add your keys. Be sure to include your user and the runner user.
 ![3-3](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/3-3.png)
 
-## 4. Programs and 📦
+## 4️⃣. Programs and 📦
 
 ### Connect via ssh and update apt package manager.
 
@@ -89,7 +89,7 @@ sudo apt install nodejs npm git nginx
 sudo npm install pm2 -g
 ```
 
-## 5. NGINX
+## 5️⃣. NGINX
 
 ### Start NGINX service, and enable to start on boot.
 
@@ -130,7 +130,7 @@ server {
 }
 ```
 
-## 6. Go👨‍👦/Domain Setup
+## 6️⃣. Go👨‍👦/Domain Setup
 
 ### Go to godaddy (or other service for managing your domain name).
 * We recommend NameCheap.
@@ -145,7 +145,7 @@ server {
 ![10-1](https://github.com/LucasHasting/Friday/blob/main/Docs/Wiki%20Images/fridayoclock-guide/10-1.png)
 
 
-## 7. SSL
+## 7️⃣. SSL
 
 ### Setup the SSL Certificate.
 
@@ -180,7 +180,7 @@ pm2 save
 
 _Instructions are [here](https://www.mongodb.com/docs/v7.0/tutorial/install-mongodb-on-ubuntu/)._
 
-## 8. CI/CD
+## 8️⃣. CI/CD
 
 ### Add private key to GitHub secretes.
 
