@@ -2,8 +2,8 @@ Welcome to the Friday wiki! MEETING TUESDAY at ~ 1:50 (barry), [Course Webpage](
 
 # Setting up fridayoclock - Infrastructure, Domain, Render
 1. [Week 1](https://github.com/LucasHasting/Friday/wiki/Setting-up-fridayoclock-(1)) - CI/CD, godaddy, ssh
-2. [Week 2](https://github.com/LucasHasting/Friday/wiki/Setting-up-fridayoclock-(2)) - securing the domain, reverse proxy, PM2
-3. [Week 3](https://lucashasting.github.io/Friday/) - An Overview of the Infrastructure (the schematic)
+2. [Week 2](https://github.com/LucasHasting/Friday/wiki/Setting-up-fridayoclock-(2)) - Securing the domain, reverse proxy, PM2
+3. [Week 3](https://lucashasting.github.io/Friday/) - An overview of the Infrastructure (the schematic)
 4. [Wrapping Up](https://github.com/LucasHasting/Friday/wiki/fridayoclock-Infrastructure-%E2%80%90-A-Guide) - Infrastructure (A Guide)
 5. [(Optional)](https://github.com/LucasHasting/Friday/wiki/Render-%E2%80%90-A-Guide) - Render (A Guide)
 
