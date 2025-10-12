@@ -20,7 +20,7 @@ Steps to setup the website:
 
 ### Select Dashboard
 
-### Select new -> web service 
+### Select New -> Web Service 
 
 ### Select your repo
 
