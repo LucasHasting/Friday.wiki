@@ -24,15 +24,17 @@ Steps to setup the website:
 
 ### Select your repo
 
-### Select Node as the language, the branch you want hosted, and the directory of the source
+### Select Node as the language, and the branch you want hosted
 
-### Select "npm i" as the build command (if you make use of packages), and the start command for your app (example: app.mjs) 
+### Select the directory of the source, "npm i" as the build command (if you make use of packages), and the start command for your app (example: app.mjs) 
 
 ### Select the free instance
 
 ### Include any environment variables
 
-### Note the Render IP Address Ranges
+### Click on the service
+
+### Click connect, note the Render IP Address Ranges
 
 ## 2️⃣ (Optional) Setup MongoDB Atlas
 
