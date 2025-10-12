@@ -1,6 +1,6 @@
 ## What are we doing...
 
-A step by step of nothing (other than pre-reqs) => code to GitHub => Website hosted on render.
+A step by step of nothing (other than pre-reqs) => Code to GitHub => Website hosted on render.
 
 _User Story: As a web developer, I want a way to host a website, so that I can make a cool website._
 
