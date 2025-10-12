@@ -20,6 +20,8 @@ Steps to setup the website:
 
 ### Select Dashboard
 
+[1-1](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/1-1.png)
+
 ### Select New -> Web Service 
 
 ### Select your repo
