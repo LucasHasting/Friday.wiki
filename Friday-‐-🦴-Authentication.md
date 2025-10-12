@@ -29,6 +29,6 @@
 
 # Wrapping Up
 * [Class Branch](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/tree/iss14)
-* [Branch for current website]()
+* [Branch for current website](https://github.com/LucasHasting/Friday/tree/FRIDAY_WEEK_1)
 * [Kanban Board](https://github.com/users/LucasHasting/projects/3)
 * [Notes]()
