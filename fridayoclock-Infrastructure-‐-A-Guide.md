@@ -1,6 +1,6 @@
 ## What are we doing...
 
-A step by step of nothing (other than pre-reqs) => code to GitHub with CI/CD to Google Cloud server to domain.
+A step by step of nothing (other than pre-reqs) => Code to GitHub with CI/CD to Google Cloud server to domain.
 
 _User Story: As a web developer, I want a web server and a CI/CD pipeline, so that I can make a cool website._
 
