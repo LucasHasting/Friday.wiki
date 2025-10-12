@@ -9,10 +9,9 @@ _Goal: Setup a development pipeline._
 Prerequisites:
 1. A Personal Laptop/Computer.
 2. A GitHub account with a repo ready to go (a NodeJs app).
-3. A Render Account ([here]())
-3. (Optional) A MongoDB Atlas Account ([here]())
+3. A Render Account ([here](https://dashboard.render.com/register))
+3. (Optional) A MongoDB Atlas Account ([here](https://www.mongodb.com/lp/cloud/atlas/try4-reg?))
 ---
-
 
 Steps to setup the website:
 
