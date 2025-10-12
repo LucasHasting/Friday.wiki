@@ -9,7 +9,7 @@ _Goal: Setup a production pipeline._
 Prerequisites:
 1. A Personal Laptop/Computer.
 2. Google Cloud Credits (via a professor or your own wallet).
-3. A GitHub account ([here]()) with a repo ready to go (a js app).
+3. A GitHub account ([here](https://github.com/signup)) with a repo ready to go (a NodeJS app).
 4. A registered domain name (we recommend [NameCheap](https://www.codecademy.com/search?query=Make%20a%20Website%20with%20NameCheap&fromPrevSearch=2d790d2d-2c26-415f-938e-e87fe041e4ab)).
 5. SSH Installed (might be installed by default).
 
