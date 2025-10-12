@@ -17,87 +17,87 @@ Steps to setup the website:
 
 ## 1️⃣ Setup Render
 
-### Select Dashboard
+### Select Dashboard.
 
 ![1-1](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/1-1.png)
 
-### Select New -> Web Service 
+### Select New -> Web Service.
 
 ![1-2](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/1-2.png)
 
-### Select your repo, Node as the language, and the branch you want hosted
+### Select your repo, Node as the language, and the branch you want hosted.
 
 ![1-3](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/1-3.png)
 
-### Select the directory of the source, "npm i" as the build command (if you make use of packages), and the start command for your app (example: app.mjs) 
+### Select the directory of the source, "npm i" as the build command (if you make use of packages), and the start command for your app (example: app.mjs). 
 
 ![1-4](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/1-4.png)
 
-### Select the free instance
+### Select the free instance.
 
 ![1-5](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/1-5.png)
 
-### Include any environment variables
+### Include any environment variables.
 
 ![1-6](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/1-6.png)
 
-### Click on the service
+### Click on the service.
 
 ![1-7](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/1-7.png)
 
-### Click connect, note the Render IP Address Ranges
+### Click connect, note the Render IP Address Ranges.
 
 ![1-8](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/1-8.png)
 
 ## 2️⃣ (Optional) Setup MongoDB Atlas
 
-### (Optional steps - If you do not already see Free as an option)
+### (Optional steps - If you do not already see Free as an option).
 
-_Create a new project_
+_Create a new project._
 
 ![2-0-1](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/2-0-1.png)
 
-_Give it a name, click next_
+_Give it a name, click next._
 
 ![2-0-1](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/2-0-2.png)
 
-_Click Create Project_
+_Click Create Project._
 
 ![2-0-1](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/2-0-3.png)
 
-_Click Clusters (on the right hand side) and create a new cluster_
+_Click Clusters (on the right hand side) and create a new cluster._
 
 ![2-0-1](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/2-0-4.png)
 
-### Select Free
+### Select Free.
 
 ![2-1](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/2-1.png)
 
-### Enter user info and then select Create New Database User
+### Enter user info and then select Create New Database User.
 
 ![2-2](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/2-2.png)
 
-### Click Choose a connection method
+### Click Choose a connection method.
 
 ![2-3](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/2-3.png)
 
-### Select Drivers
+### Select Drivers.
 
 ![2-4](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/2-4.png)
 
-### Ensure NodeJS is already accepted
+### Ensure NodeJS is already accepted.
 
 ![2-5](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/2-5.png)
 
-### Now, you have your connection string, keep not of it for your program, select Done
+### Now, you have your connection string, keep not of it for your program, select Done.
 
 ![2-6](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/2-6.png)
 
-### Go to Network Access
+### Go to Network Access.
 
 ![2-7](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/2-7.png)
 
-### Add Render IP Address Ranges and ensure your current IP Address is included in the list
+### Add Render IP Address Ranges and ensure your current IP Address is included in the list.
 
 ![2-8](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/render-guide/2-8.png)
 
