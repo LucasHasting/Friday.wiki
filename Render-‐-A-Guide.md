@@ -38,12 +38,27 @@ Steps to setup the website:
 
 ## 2️⃣ (Optional) Setup MongoDB Atlas
 
-### Go to Clusters -> Create
+### (Optional steps - If you do not already see Free as an option)
+
+_Create a new project_
+
+_Give it a name, click next_
+
+_Click Create Project_
+
+_Click Clusters (on the right hand side) and create a new cluster_
 
 ### Select Free
 
-### ...
+### Enter user info and then select Create New Database User
 
+### Click Choose a connection method
+
+### Select Drivers
+
+### Ensure NodeJS is already accepted
+
+### Now, you have your connection string, keep not of it for your program, select Done
 
 ### Go to Network Access
 
