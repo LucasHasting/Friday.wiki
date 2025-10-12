@@ -11,7 +11,8 @@ Welcome to the Friday wiki! MEETING TUESDAY at ~ 1:50 (barry), [Course Webpage](
 1. [Week 1](https://github.com/LucasHasting/Friday/wiki/Friday-%E2%80%90-%F0%9F%A6%B4-Authentication) - 🦴 Authentication
 2. Week 2 - 🦴 Dashboard and Friday Features (when/where is it Friday)
 3. Week 3 - More Friday Features (email/Friday plans)
+4. Week 4 - Ensure website has good security/best practices are met
 
 ...
 
-n. Wrapping Up
+n. Wrapping Up - docs
