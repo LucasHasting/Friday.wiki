@@ -2,6 +2,8 @@
 Links
 * [What is CI/CD and GitHub Actions](https://www.youtube.com/watch?v=YLtlz88zrLg)
 * [The yml file (starter)](https://dev.to/aixart/simplifying-deployment-using-github-actions-and-ssh-for-quick-and-easy-updates-284j)
+* [The here document](https://tldp.org/LDP/abs/html/here-docs.html)
+* [Issue fix for GitHub issues](https://github.com/rundeck/rundeck/issues/1655)
 
 Steps
 1. Added private key to GitHub secrets
