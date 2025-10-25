@@ -48,7 +48,7 @@ _Give it some resources and request a static public IP, leave default OS._
 
 ![2-2](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/2-2.png)
 
-_We choose the smallest size, if you will use a database, you will need more memory._
+_We choose the smallest size, if you will use a database, you will need more memory (g1 small or larger)._
 
 ![2-3](https://github.com/LucasHasting/Friday/blob/main/docs/wiki/fridayoclock-guide/2-4.png)
 
