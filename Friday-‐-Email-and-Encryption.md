@@ -2,6 +2,7 @@
 * [Nodemailer - Outlook](https://medium.com/@python-javascript-php-html-css/in-outlook-for-nodemailer-enable-smtp-29fb6f9aa253)
 * [Ethereal](https://ethereal.email/)
 * [Nodemailer - Testing](https://nodemailer.com/smtp/testing)
+* [Symmetric vs. Asymmetric Encryption](https://www.geeksforgeeks.org/computer-networks/difference-between-symmetric-and-asymmetric-key-encryption/)
 * [How RSA-OAEP Works](https://medium.com/asecuritysite-when-bob-met-alice/so-how-does-padding-work-in-rsa-6b34a123ca1f)
 * [OpenSSL](https://github.com/openssl/openssl)    
 
