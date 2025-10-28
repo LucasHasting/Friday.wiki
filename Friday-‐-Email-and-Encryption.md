@@ -6,11 +6,14 @@
 * [OpenSSL](https://github.com/openssl/openssl)    
 
 # Generate RSA Key Pairs - Using OpenSSL
-```
-# generate a private key with the correct length
-openssl genrsa -out private-key.pem 3072
 
-# generate corresponding public key
+_generate a private key with the correct length_
+```
+openssl genrsa -out private-key.pem 3072
+```
+
+_generate corresponding public key_
+```
 openssl rsa -in private-key.pem -pubout -out public-key.pem
 ```
 
