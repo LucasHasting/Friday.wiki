@@ -10,7 +10,7 @@
 
 _generate a private key with the correct length_
 ```
-openssl genrsa -out private-key.pem 3072
+openssl genrsa -out private-key.pem 2048
 ```
 
 _generate corresponding public key_
