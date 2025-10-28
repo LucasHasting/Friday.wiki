@@ -218,7 +218,8 @@ jobs:
           ssh -o StrictHostKeyChecking=no -i private_key.pem -tt <user>@<Web Server> <<EOF  
             # Here Document, allows for multiple commands while connected to server 
             cd <Repo_DIR> #go to repo  
-            pm2 stop <app> #in case the website is currently running
+            npm ci
+            pm2 delete <app> #in case the website is currently running
             git pull #update repo
             pm2 start <app> #start the updated app
             exit  
