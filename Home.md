@@ -10,8 +10,5 @@ Welcome to the Friday wiki! MEETING TUESDAY at ~ 1:50 (barry), [Course Webpage](
 # Making fridayoclock - The Website
 1. [Week 1](https://github.com/LucasHasting/Friday/wiki/Friday-%E2%80%90-%F0%9F%A6%B4-Authentication) - 🦴 Authentication
 2. [Week 2](https://github.com/LucasHasting/Friday/wiki/Friday-%E2%80%90-Email-and-Encryption) - Email setup, Encryption
-3. Week 3 - TBD
-
-...
-
-n. Wrapping Up - docs
+3. [Week 3]() - Dashboard, Friday Features
+4. [Wrapping Up]() - Docs and more
