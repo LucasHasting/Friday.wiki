@@ -1,4 +1,4 @@
-Welcome to the Friday wiki! MEETING TUESDAY at ~ 1:50 (barry), [Course Webpage](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki)
+Welcome to the Friday wiki! MEETING TUESDAY at ~ 1:50 (barry), [CIS 486 Course Webpage](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki)
 
 # Setting up fridayoclock - Infrastructure, Domain, Render
 1. [Module 1](https://github.com/LucasHasting/Friday/wiki/Setting-up-fridayoclock-(1)) - CI/CD, godaddy, ssh
