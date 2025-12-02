@@ -132,6 +132,11 @@ server {
 }
 ```
 
+_Add the following symbolic link._
+```bash
+sudo ln -s /etc/nginx/sites-available/reverse-proxy /etc/nginx/sites-enabled/
+```
+
 ## 6️⃣. Go👨‍👦/Domain Setup
 
 ### Go to godaddy (or other service for managing your domain name).
